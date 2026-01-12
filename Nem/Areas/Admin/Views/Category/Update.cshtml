@@ -1,0 +1,13 @@
+﻿@model Category
+<div class="container" style="align-items">
+    <form method="post">
+        <div class="form-group">
+            <label asp-for="Name">Name</label>
+            <input asp-for="Name" type="text" class="form-control" id="Name" placeholder="Enter Category Name">
+            @* <span asp-validation-for="Name" class="text-danger">Category Name is required</span> *@
+        </div>
+
+
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+</div>
